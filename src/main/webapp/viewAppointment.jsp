@@ -6,8 +6,8 @@
 </head><body>
 <form action="MainServlet" method="post">
 <input type="hidden" name="operation" value="viewRecord">
-Client Name: <input type="text" name="clientName"><br>
-Date: <input type="text" name="appointmentDate" placeholder="dd-MM-yyyy"><br>
+Client Name: <input type="text" name="clientName"><br><br/>
+Date: <input type="text" name="appointmentDate" placeholder="dd-MM-yyyy"><br><br/>
 <input type="submit" value="View">
 </form>
 </body>

@@ -9,11 +9,11 @@
 <body>
 <form action="MainServlet" method="post">
 <input type="hidden" name="operation" value="newRecord">
-Client Name: <input type="text" name="clientName"><br>
-Service: <input type="text" name="service"><br>
-Date: <input type="text" name="appointmentDate"><br>
-Time: <input type="text" name="time"><br>
-Remarks: <input type="text" name="remarks"><br>
+Client Name: <input type="text" name="clientName"><br><br/>
+Service: <input type="text" name="service"><br><br/>
+Date: <input type="text" name="appointmentDate" placeholder="dd-MM-yyyy"><br><br/>
+Time: <input type="text" name="time" placeholder="HH:MM"><br><br/>
+Remarks: <input type="text" name="remarks"><br><br/>
 <input type="submit" value="Add">
 </form>
 </body>
